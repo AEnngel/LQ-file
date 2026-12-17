@@ -29,3 +29,4 @@ https://aenngel.github.io/LQ-file/audio/{언어코드}/{해시}.mp3
 ## 현재 담긴 음원
 
 - `es` — 스페인어(유럽식), `es-ES-ElviraNeural`
+- `it` — 이탈리아어, `it-IT-ElsaNeural`
